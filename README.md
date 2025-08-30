@@ -4,19 +4,36 @@ This repository is created for practicing Git and GitHub workflows, including br
 
 ## Project Overview
 
-This is a simple project to demonstrate proper Git workflow practices including:
+This is a simple Node.js project to demonstrate proper Git workflow practices including:
 - Creating feature branches
 - Making meaningful commits
 - Raising pull requests
 - Code review processes
 
+## Project Structure
+
+```
+├── README.md
+├── package.json
+└── src/
+    └── index.js
+```
+
 ## Getting Started
 
 1. Clone the repository
-2. Create a new branch for your feature
-3. Make your changes
-4. Commit with meaningful messages
-5. Push and create a pull request
+2. Install dependencies: `npm install`
+3. Run the project: `npm start`
+4. Create a new branch for your feature
+5. Make your changes
+6. Commit with meaningful messages
+7. Push and create a pull request
+
+## Features
+
+- **ProjectManager Class**: A simple class to manage project features
+- **Feature Management**: Add and list project features
+- **Version Control**: Track project version
 
 ## Contributing
 
